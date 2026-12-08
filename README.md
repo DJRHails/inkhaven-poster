@@ -64,3 +64,14 @@ orientation; override with `columns: 5` (or any integer) if you need.
 When you are happy with the output, upload the PDF through the portal
 wizard at https://www.inkhaven.blog/portal — the team uses the portal to
 collect every poster before sending the print order.
+
+## Graduation book & cover tooling
+
+This repository also holds the print-ready **Inkhaven Graduation Book** (`6 × 9 in`
+trade paperback) cover work and Typst PDF pipeline under [`book/`](book/README.md):
+
+- [`book/cover.typ`](book/cover.typ) + [`book/tools/build_cover_pdf.py`](book/tools/build_cover_pdf.py) — Typst wraparound cover template (vector typography, embedded fonts, parametric spine width from page count & paper stock, `/TrimBox` + `/BleedBox` stamping, and `--guides` proof overlay).
+- [`book/book.typ`](book/book.typ) + [`book/examples/sample-book.typ`](book/examples/sample-book.typ) — Typst `6 × 9 in` interior book template for compiling the full graduation book PDF.
+- [`book/designs/boards/`](book/designs/boards/) — contact sheets for all cover exploration rounds (7 print-ready 4K designs plus Round 4/5 tail and cute variants).
+- [`.agents/skills/essay-covers/`](.agents/skills/essay-covers/SKILL.md) — the cover-generation skill and scripts used to gather references, generate panels, and build mood boards.
+
