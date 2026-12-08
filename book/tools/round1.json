@@ -1,0 +1,40 @@
+[
+  {
+    "name": "front-cracked-head",
+    "aspect": "3:4",
+    "prompt": "A fine 19th-century steel engraving, copperplate etching with dense cross-hatching and stipple, printed in warm sepia-brown ink on plain cream paper. Subject: the head of a classical Greek marble statue of a young man, seen in three-quarter profile facing left, blank sculpted eyes, calm and dignified, short curls. The marble face is cracked like a broken plaster cast, and every crack has been mended with small surgical stitches and metal staples. The back of the skull is broken open and overflowing with things a writer uses: curling acanthus leaves, a loose printed manuscript page, a folded antique map, a small computer browser window with a mouse-pointer cursor, a fragment of a computer keyboard with square keys, a glass ink bottle, and the capital of a broken ionic column. A long feather quill is tucked behind the ear. The neck breaks off at the bottom into tangled roots trailing downward. The whole head is centred with a generous margin of empty paper on every side; nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, with no vignette, no shading behind the head, no frame, no border, no ruled lines. Absolutely no text, letters, captions or signature anywhere."
+  },
+  {
+    "name": "front-ink-seams",
+    "aspect": "3:4",
+    "prompt": "A fine 19th-century steel engraving, copperplate etching with dense cross-hatching and stipple, printed in warm sepia-brown ink on plain cream paper. Subject: the head of a classical Greek marble statue of a young woman, seen in three-quarter profile facing left, blank sculpted eyes, hair gathered in a loose classical knot. Her marble face is cracked into pieces, and the cracks have been sewn shut with neat black thread stitches, like a mended page. From the top of her head, where the marble has split open like a lid, rise loose handwritten manuscript pages, a long feather quill, a sprig of laurel and a few square computer keyboard keys, as if thoughts were spilling out. A small glass ink bottle sits in the broken gap at the back of the skull. Below, the neck dissolves into fine roots trailing downward. The whole head is centred with a generous margin of empty paper on every side; nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, with no vignette, no shading, no frame, no border, no ruled lines. Absolutely no legible text, letters, captions or signature anywhere."
+  },
+  {
+    "name": "front-lighthouse-head",
+    "aspect": "3:4",
+    "prompt": "A fine 19th-century steel engraving, copperplate etching with dense cross-hatching and stipple, printed in warm sepia-brown ink on plain cream paper. Subject: the head of a classical Greek marble statue of a young man, seen in three-quarter profile facing left, blank sculpted eyes, short curls. The marble is cracked across the cheek and brow, and the cracks are mended with small surgical stitches. The crown of the skull has broken away, and growing out of the open head is a small, tall stone lighthouse wrapped in climbing ivy, its lamp room shining a few thin engraved rays; around the lighthouse's base, inside the head, are stacked books, loose manuscript pages, an ink bottle with a quill, and a fragment of a computer keyboard. The neck breaks off at the bottom into roots trailing downward. The whole picture is centred with a generous margin of empty paper on every side; nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, with no vignette, no shading, no frame, no border, no ruled lines. Absolutely no text, letters, captions or signature anywhere."
+  },
+  {
+    "name": "front-head-lid",
+    "aspect": "3:4",
+    "prompt": "A fine 19th-century steel engraving, copperplate etching with dense cross-hatching and stipple, printed in warm sepia-brown ink on plain cream paper. Subject: the head of a classical Greek marble statue of a young man in strict side profile facing left, blank sculpted eye, short curls. The top of the skull is hinged open like the lid of a box, held up by a single thin brass hinge; out of the open head rises a slender column of loose paper sheets, each slightly fanned, with a long feather quill standing among them. The face has a few fine cracks mended with tiny stitches. The neck ends in a clean break, and from it fine roots trail downward. Simple, elegant, uncluttered composition with lots of empty paper; the whole picture is centred with a generous margin on every side, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, with no vignette, no shading, no frame, no border, no ruled lines. Absolutely no legible text, letters, captions or signature anywhere."
+  },
+  {
+    "name": "back-hand-quill",
+    "aspect": "3:4",
+    "refs": ["front-cracked-head"],
+    "prompt": "In exactly the same engraving style, ink colour, line weight and paper as the reference image: a single right hand from the same classical marble statue, raised upright, holding a long feather quill between thumb and fingers as if about to write. The marble hand is cracked and mended with small surgical stitches and metal staples; set into the palm, where the marble has broken away, is a small patch of square computer keyboard keys. The wrist ends in a broken edge from which a single old cable emerges, and its bare wires fray into fine roots trailing downward. The hand is centred and occupies the middle two thirds of the picture, with a generous margin of empty paper on every side; nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, with no vignette, no shading, no frame, no border. Absolutely no text, letters or signature anywhere."
+  },
+  {
+    "name": "back-hand-laying-down",
+    "aspect": "3:4",
+    "refs": ["front-cracked-head"],
+    "prompt": "In exactly the same engraving style, ink colour, line weight and paper as the reference image: a single right hand from the same classical marble statue, relaxed and open, gently laying a long feather quill down across a closed leather-bound book, as when a piece of writing is finished. The marble hand is cracked and mended with small surgical stitches and metal staples. A tiny glass ink bottle stands beside the book with its stopper back in. The wrist ends in a broken marble edge from which fine roots trail downward. The group is centred with a generous margin of empty paper on every side; nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, with no vignette, no shading, no frame, no border. Absolutely no text, letters or signature anywhere."
+  },
+  {
+    "name": "back-hand-full-stop",
+    "aspect": "3:4",
+    "refs": ["front-cracked-head"],
+    "prompt": "In exactly the same engraving style, ink colour, line weight and paper as the reference image: a single right hand from the same classical marble statue, pointing downward, its index fingertip shaped into the split steel nib of a dip pen. One single round drop of ink hangs from the nib, about to fall onto the empty paper below. The marble hand is cracked and mended with small surgical stitches and metal staples, and a few square computer keyboard keys are set into the back of the hand where the marble has broken away. The wrist ends at the top in a broken edge with a sprig of acanthus leaves. The hand is centred with a generous margin of empty paper on every side; nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, with no vignette, no shading, no frame, no border. Absolutely no text, letters or signature anywhere."
+  }
+]

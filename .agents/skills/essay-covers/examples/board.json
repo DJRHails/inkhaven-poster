@@ -1,0 +1,133 @@
+{
+  "title": "“A tweet and an essay is all that is needed to unmask you”",
+  "subtitle": "Cover mood board for words-to-unmask. The chosen cover is first; every design shows the panels and references it was made from.",
+  "strips": [
+    {
+      "label": "Covers that worked",
+      "images": [
+        "src/content/writing/lares-s1/opening.webp",
+        "src/content/writing/nominative-determinism/cover.jpg",
+        "src/content/writing/for-the-sabrinas/cover.jpg"
+      ]
+    },
+    {
+      "label": "The author's same.lens board, and the finds used as references",
+      "images": [
+        ".data/covers/words-to-unmask/refs/mj_3d1ccc94b3f5.webp",
+        ".data/covers/words-to-unmask/refs/pop_3ff137b48569.webp",
+        ".data/covers/words-to-unmask/refs/mj_5cacb2a179b1.webp",
+        ".data/covers/words-to-unmask/refs/mj_177bea2470bc.webp",
+        ".data/covers/words-to-unmask/refs/mj_4397a68a86ab.webp",
+        ".data/covers/words-to-unmask/refs/mj_4a0dadfb01a3.webp",
+        ".data/covers/words-to-unmask/refs/mj_114c6e19e934.webp",
+        ".data/covers/words-to-unmask/refs/mj_5ed90c0737d8.webp",
+        ".data/covers/words-to-unmask/refs/mj_e7b10b57c8e4.webp"
+      ]
+    }
+  ],
+  "designs": [
+    {
+      "label": "Redaction bars (chosen)",
+      "image": ".data/covers/words-to-unmask/designs/design-redaction-bars.jpg",
+      "note": "Black bars centred on each panel; the third hinges at the redhead's hair and swings down.",
+      "sources": [
+        ".data/covers/words-to-unmask/generated/bare-1-auburn.png",
+        ".data/covers/words-to-unmask/generated/bare-2-black.png",
+        ".data/covers/words-to-unmask/generated/bare-3-red.png"
+      ]
+    },
+    {
+      "label": "Three fish",
+      "image": ".data/covers/words-to-unmask/designs/design-fish.jpg",
+      "note": "The board's goldfish-bag head, three times: three species, three grounds.",
+      "sources": [
+        ".data/covers/words-to-unmask/refs/mj_3d1ccc94b3f5.webp",
+        ".data/covers/words-to-unmask/generated/fish-1-goldfish.png",
+        ".data/covers/words-to-unmask/generated/fish-2-betta.png",
+        ".data/covers/words-to-unmask/generated/fish-3-puffer.png"
+      ]
+    },
+    {
+      "label": "Reeded glass: Pearl Earring",
+      "image": ".data/covers/words-to-unmask/designs/design-reeded-pearl-earring.jpg",
+      "note": "A famous face stays recognisable through the reeds, as prolific writers do.",
+      "sources": [".data/covers/words-to-unmask/refs/pearl.jpg"]
+    },
+    {
+      "label": "Silk blindfold",
+      "image": ".data/covers/words-to-unmask/designs/design-silk.jpg",
+      "note": "A cocoon of silk, a thin band, then fallen to her neck.",
+      "sources": [
+        ".data/covers/words-to-unmask/refs/mj_114c6e19e934.webp",
+        ".data/covers/words-to-unmask/generated/silk-1b-cocoon.png",
+        ".data/covers/words-to-unmask/generated/silk-2-thin.png",
+        ".data/covers/words-to-unmask/generated/silk-3-fallen.png"
+      ]
+    },
+    {
+      "label": "Neon bar",
+      "image": ".data/covers/words-to-unmask/designs/design-neon.jpg",
+      "note": "A marble bust whose redaction bar flickers, then goes out.",
+      "sources": [
+        ".data/covers/words-to-unmask/refs/mj_5ed90c0737d8.webp",
+        ".data/covers/words-to-unmask/generated/neon-1-bar.png",
+        ".data/covers/words-to-unmask/generated/neon-2-flicker.png",
+        ".data/covers/words-to-unmask/generated/neon-3-off.png"
+      ]
+    },
+    {
+      "label": "Fingerprint to face",
+      "image": ".data/covers/words-to-unmask/designs/design-fingerprint.jpg",
+      "note": "A print, a print becoming a face, a face.",
+      "sources": [
+        ".data/covers/words-to-unmask/refs/mj_4397a68a86ab.webp",
+        ".data/covers/words-to-unmask/refs/mj_5cacb2a179b1.webp",
+        ".data/covers/words-to-unmask/generated/print-1-whorl.png",
+        ".data/covers/words-to-unmask/generated/print-2-emerging.png",
+        ".data/covers/words-to-unmask/generated/print-3-face.png"
+      ]
+    },
+    {
+      "label": "Hands over her eyes",
+      "image": ".data/covers/words-to-unmask/designs/design-hands.jpg",
+      "note": "Many hands, three hands, no hands.",
+      "sources": [
+        ".data/covers/words-to-unmask/refs/mj_e7b10b57c8e4.webp",
+        ".data/covers/words-to-unmask/generated/hands-1b-crowd.png",
+        ".data/covers/words-to-unmask/generated/hands-2c-three.png",
+        ".data/covers/words-to-unmask/generated/hands-3c-none.png"
+      ]
+    },
+    {
+      "label": "Guy Fawkes, taken off",
+      "image": ".data/covers/words-to-unmask/designs/design-fawkes-masks-off.jpg",
+      "note": "Anonymous masks; the third is in her hand and she is looking at you.",
+      "sources": [
+        ".data/covers/words-to-unmask/generated/fawkes-1.png",
+        ".data/covers/words-to-unmask/generated/fawkes-2.png",
+        ".data/covers/words-to-unmask/generated/fawkes-3b-off.png"
+      ]
+    },
+    {
+      "label": "White masks, one taken off",
+      "image": ".data/covers/words-to-unmask/designs/design-white-masks-off.jpg",
+      "note": "Two blank faces, then hers, mask in hand.",
+      "sources": [
+        ".data/covers/words-to-unmask/generated/white-1.png",
+        ".data/covers/words-to-unmask/generated/masks-2-white.png",
+        ".data/covers/words-to-unmask/generated/white-3b-off.png"
+      ]
+    },
+    {
+      "label": "Origami animals",
+      "image": ".data/covers/words-to-unmask/designs/design-origami.jpg",
+      "note": "Fox, owl, then a rabbit pushed up off her face.",
+      "sources": [
+        ".data/covers/words-to-unmask/refs/pop_3ff137b48569.webp",
+        ".data/covers/words-to-unmask/generated/origami-1-fox.png",
+        ".data/covers/words-to-unmask/generated/origami-2-owl.png",
+        ".data/covers/words-to-unmask/generated/origami-3-rabbit-off.png"
+      ]
+    }
+  ]
+}

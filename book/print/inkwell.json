@@ -1,0 +1,11 @@
+{
+ "front_art": "../generated/4k/front-inkwell-head.png",
+ "back_art": "../generated/4k/back-plate-hand.png",
+ "front_box": [
+  60,
+  60,
+  480,
+  590
+ ],
+ "bleed": 12.5
+}

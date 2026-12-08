@@ -1,0 +1,8 @@
+faithful https://cdn.hails.info/img/1cb58ae6b35e91b89fbcc8f707d0f429.png
+scroll https://cdn.hails.info/img/82814776d9d08e5c39a649685b2cfbfd.png
+inkwell https://cdn.hails.info/img/d4e996dc280ddeec38d42418760711c2.png
+pen-lighthouse https://cdn.hails.info/img/4f02ab2b3755f59d7b00d0343d65486a.png
+lighthaven https://cdn.hails.info/img/a7395ac4a0dbd067afb129a0dc865371.png
+open-lid https://cdn.hails.info/img/da61db84002b5756e2385ff464de208b.png
+mended-muse https://cdn.hails.info/img/69beb331f366d1030994b3f066b0972c.png
+board https://cdn.hails.info/img/2d5ecc3f8e8fe436bb689a118394305f.jpg

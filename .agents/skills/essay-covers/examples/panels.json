@@ -1,0 +1,26 @@
+[
+  {
+    "name": "fish-1-goldfish",
+    "aspect": "2:3",
+    "refs": [".data/covers/words-to-unmask/refs/mj_3d1ccc94b3f5.webp"],
+    "prompt": "Surreal conceptual photograph in the style of the reference image: a person in a beige trench coat, pale shirt and dark tie, seen from the chest up, facing the camera, whose head is replaced by a clear plastic bag of water tied at the top, with one orange goldfish swimming inside. Instead of the grey haze, the backdrop is ONE plain, flat, evenly lit saturated ultramarine-blue colour from edge to edge. Simple, centred, high contrast. No text, no border."
+  },
+  {
+    "name": "fish-2-betta",
+    "aspect": "2:3",
+    "refs": ["fish-1-goldfish"],
+    "prompt": "Exactly the same photograph style, framing, trench coat, tie and water-bag head as the reference image, but a different person and a different fish: inside the bag swims one vivid blue-and-violet betta fish with long flowing fins. The backdrop is ONE plain, flat, evenly lit saturated saffron-yellow colour from edge to edge. No text, no border."
+  },
+  {
+    "name": "fish-3-puffer",
+    "aspect": "2:3",
+    "refs": ["fish-1-goldfish"],
+    "prompt": "Exactly the same photograph style, framing, trench coat, tie and water-bag head as the reference image, but a different person and a different fish: inside the bag a small spotted yellow pufferfish, fully puffed up into a round ball, stares straight out at the camera. The backdrop is ONE plain, flat, evenly lit saturated vermilion-red colour from edge to edge. No text, no border."
+  },
+  {
+    "name": "bare-3-red",
+    "aspect": "2:3",
+    "refs": [".data/covers/words-to-unmask/generated/white-3b-off.png"],
+    "prompt": "The same young woman, hair, gown, background and painting style as the reference image, but holding nothing: no mask anywhere, hands out of frame. Head and shoulders, her bare face looking straight at the viewer with a faint, knowing smile. The background is ONE single plain, flat, evenly lit vermilion-red colour from edge to edge. No picture frame, no border, no text."
+  }
+]

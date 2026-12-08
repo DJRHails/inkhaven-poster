@@ -1,0 +1,12 @@
+board-tail https://cdn.hails.info/img/961fa127ebcd562ba0873e902d64f4e7.jpg
+board-cute https://cdn.hails.info/img/9f64dca10b94e3687df76fcc30612522.jpg
+tail-beehive https://cdn.hails.info/img/f7861fe25cf141869c31b2235156b787.png
+tail-clock-head https://cdn.hails.info/img/d34e4cd3614cd7ca1d9f2ee06277cbd5.png
+tail-hatching https://cdn.hails.info/img/51720c5f63fa92738762451717804704.png
+tail-hourglass https://cdn.hails.info/img/7a89b70272121bf3add3cf8283633eb7.png
+tail-octopus https://cdn.hails.info/img/a821e93ae344e11f5af8aed8db643d40.png
+tail-thirty-moons https://cdn.hails.info/img/bd4cbc8abdd4e5ef75dbcd6dd736a92b.png
+cute-bust https://cdn.hails.info/img/79c8fa11694b6be3024d2af54e7f772d.png
+cute-hedgehog https://cdn.hails.info/img/a9337a089e5f6dd687767efdc9cc2e71.png
+cute-mouse https://cdn.hails.info/img/06181a904762dc0ba4ba2fd663850319.png
+cute-owl https://cdn.hails.info/img/c1ad75c38b155eeec8f0972f2eddbea4.png

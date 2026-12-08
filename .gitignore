@@ -1,2 +1,8 @@
 *.pdf
 .DS_Store
+.data/
+.ruff_cache/
+__pycache__/
+book/out/
+book/build/
+

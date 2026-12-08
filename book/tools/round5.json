@@ -1,0 +1,98 @@
+[
+  {
+    "name": "front-tail-hourglass",
+    "aspect": "3:4",
+    "refs": [
+      "book/generated/front-cracked-head-simple.png"
+    ],
+    "prompt": "In exactly the same engraving style, warm sepia-brown ink, line weight, cross-hatching and stipple as the reference image. The head of a classical Greek marble statue of a young man in three-quarter profile, blank sculpted eyes, short curls, cut cleanly in half at the brow and made of glass like an hourglass: dark ink pours in a thin stream from the top of the skull down through the narrow neck, and below the broken marble neck it lands as a neat small stack of written pages. Simple and uncluttered, lots of empty paper; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No legible text, no signature."
+  },
+  {
+    "name": "front-tail-thirty-moons",
+    "aspect": "3:4",
+    "refs": [
+      "book/generated/front-cracked-head-simple.png"
+    ],
+    "prompt": "In exactly the same engraving style, warm sepia-brown ink, line weight, cross-hatching and stipple as the reference image. A single small antique writing desk with one lit candle and a chair, seen from the side, tiny in the lower middle of the picture. Above it, a wide arc of exactly thirty small moons crosses the sky from left to right, waxing from a thin crescent to full, each drawn in fine engraved line. Nothing else. Simple and uncluttered, lots of empty paper; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No legible text, no signature."
+  },
+  {
+    "name": "front-tail-clock-head",
+    "aspect": "3:4",
+    "refs": [
+      "book/generated/front-cracked-head-simple.png"
+    ],
+    "prompt": "In exactly the same engraving style, warm sepia-brown ink, line weight, cross-hatching and stipple as the reference image. The head of a classical Greek marble statue of a young man in strict side profile facing left, short curls, blank eye. Set flush into his temple is a small round clock face with Roman numerals, its two hands at one minute to midnight. Fine cracks radiate from the clock, mended with tiny stitches. The neck ends in a clean, plain broken marble edge. Simple and uncluttered, lots of empty paper; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No legible text, no signature."
+  },
+  {
+    "name": "front-tail-octopus",
+    "aspect": "3:4",
+    "refs": [
+      "book/generated/front-cracked-head-simple.png"
+    ],
+    "prompt": "In exactly the same engraving style, warm sepia-brown ink, line weight, cross-hatching and stipple as the reference image. An octopus in the manner of an old natural-history plate, sitting upright, each of its eight arms curled round a different writing tool: a feather quill, a fountain pen, a dip pen, a pencil, a brush, a stick of chalk, a typewriter key, a stylus. A single page lies beneath it covered in faint scribble. Elegant scientific engraving. Simple and uncluttered, lots of empty paper; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No legible text, no signature."
+  },
+  {
+    "name": "front-tail-hatching",
+    "aspect": "3:4",
+    "refs": [
+      "book/generated/front-cracked-head-simple.png"
+    ],
+    "prompt": "In exactly the same engraving style, warm sepia-brown ink, line weight, cross-hatching and stipple as the reference image. A large cracked egg, the top third of the shell broken away, and emerging from it the head of a classical Greek marble statue of a young man, blank sculpted eyes, short curls, as if just hatched. The cracks in the eggshell continue across the marble face, mended with tiny stitches. A few shell fragments lie at the base. Simple and uncluttered, lots of empty paper; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No legible text, no signature."
+  },
+  {
+    "name": "front-tail-beehive",
+    "aspect": "3:4",
+    "refs": [
+      "book/generated/front-cracked-head-simple.png"
+    ],
+    "prompt": "In exactly the same engraving style, warm sepia-brown ink, line weight, cross-hatching and stipple as the reference image. A cut-away engraving of a tall old-fashioned straw bee skep, opened to show its comb inside; each hexagonal cell holds a tiny writing desk with a tiny figure bent over a page. One or two bees carry folded letters out of the entrance. Precise natural-history plate. Simple and uncluttered, lots of empty paper; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No legible text, no signature."
+  },
+  {
+    "name": "back-tail-crane",
+    "aspect": "3:4",
+    "refs": [
+      "book/generated/back-hand-nib-raised.png"
+    ],
+    "prompt": "In exactly the same engraving style, warm sepia-brown ink, line weight, cross-hatching and stipple as the reference image. The same cracked marble statue hand with its index fingernail a steel fountain-pen nib, open and raised, palm up, having just let go of a small origami crane folded from a handwritten manuscript page, which flies up and away above the fingers. The wrist ends in a clean, plain broken marble edge with nothing coming out of it. Simple and uncluttered, lots of empty paper; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No legible text, no signature."
+  },
+  {
+    "name": "front-cute-owl",
+    "aspect": "3:4",
+    "refs": [
+      "book/generated/front-cracked-head-simple.png"
+    ],
+    "prompt": "A charming, gentle storybook engraving in exactly the same warm sepia-brown ink, line weight, cross-hatching and stipple as the reference image, like a Victorian children's book plate: sweet, small and warm, never cartoonish or glossy. A small round owlet wearing a scholar's mortarboard cap a little too big for it, tassel hanging over one eye, perched on the rim of a glass inkwell, holding a feather quill in one foot with great seriousness. A drop of ink on its chest feathers. Simple and uncluttered, lots of empty paper; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No legible text, no signature."
+  },
+  {
+    "name": "front-cute-mouse",
+    "aspect": "3:4",
+    "refs": [
+      "book/generated/front-cracked-head-simple.png"
+    ],
+    "prompt": "A charming, gentle storybook engraving in exactly the same warm sepia-brown ink, line weight, cross-hatching and stipple as the reference image, like a Victorian children's book plate: sweet, small and warm, never cartoonish or glossy. A tiny field mouse in a waistcoat sitting at a writing desk made from a matchbox, writing with a feather quill twice its size by the light of a candle stub, a neat stack of thirty tiny finished pages beside it tied with string. Simple and uncluttered, lots of empty paper; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No legible text, no signature."
+  },
+  {
+    "name": "front-cute-bust",
+    "aspect": "3:4",
+    "refs": [
+      "book/generated/front-cracked-head-simple.png"
+    ],
+    "prompt": "A charming, gentle storybook engraving in exactly the same warm sepia-brown ink, line weight, cross-hatching and stipple as the reference image, like a Victorian children's book plate: sweet, small and warm, never cartoonish or glossy. A small, sweet, slightly chubby classical marble bust of a young person with short curls and a soft contented smile, eyes closed, wearing a graduation mortarboard at a jaunty tilt; one crack on the cheek is mended with a single small sticking plaster. The bust ends in a plain round marble base. Simple and uncluttered, lots of empty paper; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No legible text, no signature."
+  },
+  {
+    "name": "front-cute-hedgehog",
+    "aspect": "3:4",
+    "refs": [
+      "book/generated/front-cracked-head-simple.png"
+    ],
+    "prompt": "A charming, gentle storybook engraving in exactly the same warm sepia-brown ink, line weight, cross-hatching and stipple as the reference image, like a Victorian children's book plate: sweet, small and warm, never cartoonish or glossy. A little hedgehog sitting up on its hind legs, whose spines are all tiny feather quills and fountain pens bristling outward, holding a single folded page in its front paws and looking pleased with itself. Simple and uncluttered, lots of empty paper; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No legible text, no signature."
+  },
+  {
+    "name": "back-cute-cat",
+    "aspect": "3:4",
+    "refs": [
+      "book/generated/back-hand-nib-raised.png"
+    ],
+    "prompt": "A charming, gentle storybook engraving in exactly the same warm sepia-brown ink, line weight, cross-hatching and stipple as the reference image, like a Victorian children's book plate: sweet, small and warm, never cartoonish or glossy. A small cat curled fast asleep on top of a tall, neat stack of finished manuscript pages, one paw resting on a feather quill, a capped inkwell beside the stack. Content and finished. Simple and uncluttered, lots of empty paper; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No legible text, no signature."
+  }
+]

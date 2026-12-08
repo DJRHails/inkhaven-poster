@@ -1,0 +1,14 @@
+[
+  {
+    "name": "back-hand-nib-pinch",
+    "aspect": "3:4",
+    "refs": ["book/generated/back-hand-quill-simple.png"],
+    "prompt": "Exactly the same picture as the reference image: the same engraving style, the same raised cracked marble hand in the same pose, size and place, with the small patch of keyboard keys set into the palm and the same clean broken wrist, on the same plain cream paper. Change ONE thing: REMOVE the feather quill completely, and replace the FINGERNAIL of the index finger with a steel fountain-pen nib. The nib grows out of the nail bed where the nail should be, follows the line of the finger and extends a little past the fingertip to a fine split point, with its breather hole and slit clearly engraved. The fingertip is otherwise a normal marble fingertip. Keep everything else the same. No text, no border, no signature."
+  },
+  {
+    "name": "back-hand-nib-raised",
+    "aspect": "3:4",
+    "refs": ["book/generated/back-hand-quill-simple.png"],
+    "prompt": "In exactly the same engraving style, ink colour, line weight and paper as the reference image: the same cracked marble statue hand, now raised upright with the index finger extended straight up and the other fingers gently curled, as if about to write. The FINGERNAIL of the index finger is a steel fountain-pen nib: it grows out of the nail bed where the nail should be, follows the line of the finger and extends a little past the fingertip to a fine split point, with its breather hole and slit clearly engraved. A small patch of square keyboard keys is set into the palm where the marble has broken away. Two or three small stitches mend the cracks. The wrist ends in a clean, plain broken marble edge with nothing below it. No quill, no roots, no cables. The hand is centred with a generous margin of empty paper on every side. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge. No text, no border, no signature."
+  }
+]

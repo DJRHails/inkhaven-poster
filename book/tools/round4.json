@@ -1,0 +1,50 @@
+[
+  {
+    "name": "front-scroll-spiral",
+    "aspect": "3:4",
+    "refs": ["book/refs/samelens/thumbs/midjourney__mj_b4d885dde007.webp", "book/generated/front-head-lid-simple.png"],
+    "prompt": "A fine 19th-century steel engraving in the style of the second reference image (warm sepia-brown ink, cross-hatching and stipple, plain cream paper), with the idea of the first reference image: the head of a classical Greek marble statue of a young man in strict side profile facing left, blank sculpted eye, short curls. From the crown of his head rises one long ribbon of paper, a single unbroken strip of manuscript that coils upward in a tall, neat spiral like a column of smoke, its edges curling. Faint illegible lines of handwriting on the strip. A few fine cracks in the marble mended with tiny stitches. The neck ends in a clean, plain broken marble edge with nothing below it. Simple, elegant, lots of empty paper; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No legible text, no signature."
+  },
+  {
+    "name": "front-janus",
+    "aspect": "3:4",
+    "refs": ["book/refs/samelens/thumbs/midjourney__mj_eea488059d7b.webp", "book/generated/front-cracked-head-simple.png"],
+    "prompt": "A fine 19th-century steel engraving in the style of the second reference image (warm sepia-brown ink, cross-hatching and stipple, plain cream paper). Subject: a classical marble Janus head, two faces sharing one head, back to back: the face on the left looks left and is smooth, calm, unmarked marble; the face on the right looks right and is cracked all over, its cracks neatly mended with small stitches and staples, and with a few square keyboard keys set into the cheek where the marble broke away. One shared crown of short curls. The neck ends in a clean, plain broken marble edge with nothing below it. Simple composition with lots of empty paper; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No text, no signature."
+  },
+  {
+    "name": "front-inkwell-head",
+    "aspect": "3:4",
+    "refs": ["book/generated/front-cracked-head-simple.png"],
+    "prompt": "In exactly the same engraving style, ink colour, line weight and paper as the reference image: the head of a classical Greek marble statue of a young man in three-quarter profile facing left, blank sculpted eyes, short curls. The top of his skull has been cut off cleanly, and the open head is an inkwell: it is filled to the brim with glossy black ink, and a single long feather quill stands dipped in it, leaning back. One small drop of ink runs down from the brim over his temple. A few fine cracks mended with tiny stitches. The neck ends in a clean, plain broken marble edge with nothing below it. Simple and uncluttered; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No text, no signature."
+  },
+  {
+    "name": "front-pen-lighthouse",
+    "aspect": "3:4",
+    "refs": ["book/refs/samelens/thumbs/midjourney__mj_986b88b6e374.webp", "book/generated/front-lighthouse-head-simple.png"],
+    "prompt": "A fine 19th-century steel engraving in the style of the second reference image (warm sepia-brown ink, cross-hatching and stipple, plain cream paper). Subject: a lighthouse that is also a fountain pen, standing on a small rocky outcrop with a few engraved waves round its foot. The tower is the barrel of an old fountain pen, upright, with its ribbed section as the gallery; at the top, instead of a lamp room, the steel nib points up to the sky, and thin engraved rays of light shine out from the nib's breather hole in both directions. Simple, elegant, lots of empty paper; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no sky shading, no frame, no border. No text, no signature."
+  },
+  {
+    "name": "front-gold-seams",
+    "aspect": "3:4",
+    "refs": ["book/refs/samelens/thumbs/midjourney__mj_878b70cdf18a.webp", "book/generated/front-cracked-head-simple.png"],
+    "prompt": "A fine 19th-century steel engraving in the style of the second reference image (warm sepia-brown ink, cross-hatching and stipple, plain cream paper), with the idea of the first: the head of a classical Greek marble statue of a young man in three-quarter profile facing left, blank sculpted eyes, short curls, broken into many pieces and mended in the kintsugi manner, every crack filled with a seam of GOLD. The gold seams are the only colour in the picture, a flat metallic gold ink; everything else is sepia engraving. No objects, no roots. The neck ends in a clean, plain broken marble edge. Simple and striking; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No text, no signature."
+  },
+  {
+    "name": "front-page-head",
+    "aspect": "3:4",
+    "refs": ["book/refs/samelens/thumbs/illustrations__ill_1219200f9c73.webp", "book/generated/front-head-lid-simple.png"],
+    "prompt": "A fine 19th-century steel engraving in the style of the second reference image (warm sepia-brown ink, cross-hatching and stipple, plain cream paper). Subject: a classical head of a young man in side profile facing left, in the pose of the first reference image, but sculpted entirely from stacked sheets of paper, like a laminated paper sculpture: hundreds of thin horizontal pages piled up, their edges forming the contours of brow, nose, lips, chin and curls. At the back of the head the top few pages lift and flutter loose, as if the wind caught them. The neck ends in a clean flat edge of stacked paper. Simple and elegant; centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No legible text, no signature."
+  },
+  {
+    "name": "back-plate-hand",
+    "aspect": "3:4",
+    "refs": ["book/refs/samelens/thumbs/illustrations__ill_c616daa3dd2d.webp", "book/generated/back-hand-nib-raised.png"],
+    "prompt": "In exactly the same engraving style, ink colour, line weight and paper as the second reference image, with the precise anatomical-plate look of the first: a single right hand from a classical marble statue, palm up and open, resting flat as if offering something. In the centre of the palm sits one single, perfectly round, glossy drop of black ink, like a full stop. The index fingernail is a steel fountain-pen nib, as in the second reference image. Two or three small stitches mend fine cracks. The wrist ends in a clean, plain broken marble edge with nothing coming out of it. No figure numbers, no captions. Centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No text, no signature."
+  },
+  {
+    "name": "back-nib-writing",
+    "aspect": "3:4",
+    "refs": ["book/generated/back-hand-nib-raised.png"],
+    "prompt": "In exactly the same engraving style, ink colour, line weight and paper as the reference image: the same cracked marble statue hand with its index fingernail a steel fountain-pen nib, now seen from the side, writing: the nib touches the paper at the bottom of the picture and has just drawn one single short, elegant, looping line of ink, ending in a full stop. The other fingers are gently curled. Two or three small stitches mend fine cracks. The wrist ends in a clean, plain broken marble edge with nothing coming out of it. No keyboard keys. Centred with a generous margin, nothing touches the image edge. Background: ONE plain, flat, evenly lit cream paper colour from edge to edge, no vignette, no frame, no border. No legible text, no signature."
+  }
+]

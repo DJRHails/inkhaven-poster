@@ -1,0 +1,11 @@
+{
+ "front_art": "../generated/4k/front-scroll-spiral.png",
+ "back_art": "../generated/4k/back-nib-writing.png",
+ "bleed": 12.5,
+ "front_box": [
+  20,
+  62,
+  560,
+  616
+ ]
+}
