@@ -2,43 +2,43 @@
   {
     "name": "front-ink-seams-simple",
     "aspect": "3:4",
-    "refs": ["book/generated/front-ink-seams.png"],
+    "refs": ["inkhaven-book/generated/front-ink-seams.png"],
     "prompt": "Exactly the same picture as the reference image: the same engraving style, the same marble head of a young woman in the same pose, size and place, with the same cracks sewn shut with thread, on the same plain cream paper. Simplify it. REMOVE all the roots: the neck now ends in a clean, plain broken marble edge with nothing below it, only empty paper. REMOVE the floating keyboard keys and the ink bottle. From the split at the top of her head rise only a single long feather quill, a few loose manuscript pages and one small sprig of laurel, fewer and calmer than before. Keep everything else the same. Plenty of empty paper round the head. No text, no border, no signature."
   },
   {
     "name": "back-hand-quill-simple",
     "aspect": "3:4",
-    "refs": ["book/generated/back-hand-quill.png"],
+    "refs": ["inkhaven-book/generated/back-hand-quill.png"],
     "prompt": "Exactly the same picture as the reference image: the same engraving style, the same raised marble hand holding the same feather quill, in the same pose, size and place, with the small patch of keyboard keys set into the palm, on the same plain cream paper. Simplify it. REMOVE the cable, the wires and the roots entirely: the wrist now ends in a clean, plain broken marble edge with nothing below it, only empty paper. Use fewer stitches and staples: only two or three. Keep everything else the same. No text, no border, no signature."
   },
   {
     "name": "front-cracked-head-simple",
     "aspect": "3:4",
-    "refs": ["book/generated/front-cracked-head.png"],
+    "refs": ["inkhaven-book/generated/front-cracked-head.png"],
     "prompt": "Exactly the same picture as the reference image: the same engraving style, the same cracked and stitched marble head of a young man in the same pose, size and place, with the feather quill tucked behind his ear, on the same plain cream paper. Simplify it. REMOVE all the roots: the neck now ends in a clean, plain broken marble edge with nothing below it, only empty paper. In the open back of the skull keep ONLY the small browser window with the mouse cursor, the fragment of keyboard keys and one loose manuscript page; REMOVE the acanthus leaves, the map, the ionic column and the ink bottle. Keep everything else the same. No text, no border, no signature."
   },
   {
     "name": "front-lighthouse-head-simple",
     "aspect": "3:4",
-    "refs": ["book/generated/front-lighthouse-head.png"],
+    "refs": ["inkhaven-book/generated/front-lighthouse-head.png"],
     "prompt": "Exactly the same picture as the reference image: the same engraving style, the same cracked and stitched marble head of a young man in the same pose, size and place, with the same ivy-covered lighthouse rising out of the open top of his head and its thin rays, on the same plain cream paper. Simplify it. REMOVE all the roots: the neck now ends in a clean, plain broken marble edge with nothing below it, only empty paper. REMOVE the books, scroll, ink bottle, quill and keyboard round the lighthouse's base: the lighthouse stands alone in the broken crown of the head. Keep everything else the same. No text, no border, no signature."
   },
   {
     "name": "back-hand-full-stop-simple",
     "aspect": "3:4",
-    "refs": ["book/generated/back-hand-full-stop.png"],
+    "refs": ["inkhaven-book/generated/back-hand-full-stop.png"],
     "prompt": "Exactly the same picture as the reference image: the same engraving style, the same marble hand pointing down with its fingertip shaped into a steel pen nib and the single round drop of ink hanging below it, in the same pose, size and place, on the same plain cream paper. Simplify it. REMOVE the acanthus leaves at the wrist: the wrist now ends in a clean, plain broken marble edge. REMOVE the keyboard keys from the back of the hand: smooth marble there. Use fewer stitches and staples: only two or three. Keep everything else the same. No text, no border, no signature."
   },
   {
     "name": "front-head-lid-simple",
     "aspect": "3:4",
-    "refs": ["book/generated/front-head-lid.png"],
+    "refs": ["inkhaven-book/generated/front-head-lid.png"],
     "prompt": "Exactly the same picture as the reference image: the same engraving style, the same marble head in profile with the top of the skull hinged open like a lid, the same fanned paper sheets and feather quill rising out of it, in the same pose, size and place, on the same plain cream paper. Simplify it. REMOVE all the roots: the neck now ends in a clean, plain broken marble edge with nothing below it, only empty paper. Keep everything else the same. No text, no border, no signature."
   },
   {
     "name": "back-hand-laying-down-simple",
     "aspect": "3:4",
-    "refs": ["book/generated/back-hand-laying-down.png"],
+    "refs": ["inkhaven-book/generated/back-hand-laying-down.png"],
     "prompt": "Exactly the same picture as the reference image: the same engraving style, the same marble hand laying the same feather quill down across the same closed leather book, with the same small stoppered ink bottle, in the same pose, size and place, on the same plain cream paper. Simplify it. REMOVE the roots at the wrist: the wrist now ends in a clean, plain broken marble edge with nothing coming out of it. Use fewer stitches and staples: only two or three. Keep everything else the same. No text, no border, no signature."
   }
 ]

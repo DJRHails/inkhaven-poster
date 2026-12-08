@@ -2,22 +2,22 @@
 # requires-python = ">=3.13"
 # dependencies = ["numpy==2.3.5", "pillow==12.0.0", "pikepdf==9.5.2"]
 # ///
-"""Build a print-ready wraparound book cover PDF via Typst (`book/cover.typ`).
+"""Build a print-ready wraparound book cover PDF via Typst (`inkhaven-book/cover.typ`).
 
 Usage:
-    uv run book/tools/build_cover_pdf.py <design.json> <out.pdf> [options]
+    uv run inkhaven-book/tools/build_cover_pdf.py <design.json> <out.pdf> [options]
 
 Examples:
     # Press-ready PDF with 0.125 in bleed and /TrimBox + /BleedBox metadata:
-    uv run book/tools/build_cover_pdf.py book/print/faithful.json book/out/faithful.pdf
+    uv run inkhaven-book/tools/build_cover_pdf.py inkhaven-book/print/faithful.json inkhaven-book/out/faithful.pdf
 
     # Compute spine width from exact interior page count + paper stock:
-    uv run book/tools/build_cover_pdf.py book/print/faithful.json book/out/faithful-240p.pdf \\
+    uv run inkhaven-book/tools/build_cover_pdf.py inkhaven-book/print/faithful.json inkhaven-book/out/faithful-240p.pdf \\
         --pages 240 --stock kdp-cream
 
     # Proof PDF + PNG preview showing trim, spine-fold, and safe-zone overlays:
-    uv run book/tools/build_cover_pdf.py book/print/faithful.json book/out/faithful-proof.pdf \\
-        --guides --png book/out/faithful-proof.png
+    uv run inkhaven-book/tools/build_cover_pdf.py inkhaven-book/print/faithful.json inkhaven-book/out/faithful-proof.pdf \\
+        --guides --png inkhaven-book/out/faithful-proof.png
 
 Why Typst instead of a Chromium PNG screenshot:
     - All typography and rules stay crisp vector paths with embedded Cormorant Garamond
@@ -177,7 +177,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(
         description="Compile a print-ready wraparound book cover PDF with Typst."
     )
-    parser.add_argument("design", type=Path, help="Design JSON (e.g. book/print/faithful.json)")
+    parser.add_argument("design", type=Path, help="Design JSON (e.g. inkhaven-book/print/faithful.json)")
     parser.add_argument("out", type=Path, help="Output PDF path")
     parser.add_argument("--trim-w", type=float, default=6.0, help="Trim width in inches (default: 6.0)")
     parser.add_argument("--trim-h", type=float, default=9.0, help="Trim height in inches (default: 9.0)")
@@ -248,7 +248,7 @@ def main() -> None:
     typst = find_typst()
 
     # Typst resolves paths relative to --root (here REPO_ROOT), so place prepared
-    # art inside a temp dir under book/build/ and clean it up automatically.
+    # art inside a temp dir under inkhaven-book/build/ and clean it up automatically.
     build_root = BOOK_DIR / "build"
     build_root.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=build_root, prefix="cover-") as tmp:
@@ -322,8 +322,8 @@ def main() -> None:
     )
     if min(front_dpi, back_dpi) < 300:
         print(
-            "  WARNING: artwork is below 300 dpi (1K draft?). Upscale with book/tools/upscale.py "
-            "or pick a design under book/print/ for press."
+            "  WARNING: artwork is below 300 dpi (1K draft?). Upscale with inkhaven-book/tools/upscale.py "
+            "or pick a design under inkhaven-book/print/ for press."
         )
     if args.guides:
         print("  NOTE: proof guides are enabled — re-run without --guides for the press file.")

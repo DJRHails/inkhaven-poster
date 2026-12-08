@@ -1,5 +1,5 @@
 // Print-ready 6x9 in trade paperback interior template for the Inkhaven Graduation Book.
-// Pairs with `book/cover.typ` (same Cormorant Garamond + Newsreader typography and
+// Pairs with `inkhaven-book/cover.typ` (same Cormorant Garamond + Newsreader typography and
 // diamond-rule ornament) and uses K-only black ink, mirrored inside/outside margins,
 // running headers, automatic Table of Contents, and essay chapter openings.
 

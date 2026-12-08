@@ -6,8 +6,8 @@
 import json
 from pathlib import Path
 
-HEAD = "book/generated/front-cracked-head-simple.png"
-HAND = "book/generated/back-hand-nib-raised.png"
+HEAD = "inkhaven-book/generated/front-cracked-head-simple.png"
+HAND = "inkhaven-book/generated/back-hand-nib-raised.png"
 STYLE = (
     "In exactly the same engraving style, warm sepia-brown ink, line weight, cross-hatching and "
     "stipple as the reference image. "

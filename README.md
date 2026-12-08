@@ -68,10 +68,10 @@ collect every poster before sending the print order.
 ## Graduation book & cover tooling
 
 This repository also holds the print-ready **Inkhaven Graduation Book** (`6 × 9 in`
-trade paperback) cover work and Typst PDF pipeline under [`book/`](book/README.md):
+trade paperback) cover work and Typst PDF pipeline under [`inkhaven-book/`](inkhaven-book/README.md):
 
-- [`book/cover.typ`](book/cover.typ) + [`book/tools/build_cover_pdf.py`](book/tools/build_cover_pdf.py) — Typst wraparound cover template (vector typography, embedded fonts, parametric spine width from page count & paper stock, `/TrimBox` + `/BleedBox` stamping, and `--guides` proof overlay).
-- [`book/book.typ`](book/book.typ) + [`book/examples/sample-book.typ`](book/examples/sample-book.typ) — Typst `6 × 9 in` interior book template for compiling the full graduation book PDF.
-- [`book/designs/boards/`](book/designs/boards/) — contact sheets for all cover exploration rounds (7 print-ready 4K designs plus Round 4/5 tail and cute variants).
+- [`inkhaven-book/cover.typ`](inkhaven-book/cover.typ) + [`inkhaven-book/tools/build_cover_pdf.py`](inkhaven-book/tools/build_cover_pdf.py) — Typst wraparound cover template (vector typography, embedded fonts, parametric spine width from page count & paper stock, `/TrimBox` + `/BleedBox` stamping, and `--guides` proof overlay).
+- [`inkhaven-book/book.typ`](inkhaven-book/book.typ) + [`inkhaven-book/examples/sample-book.typ`](inkhaven-book/examples/sample-book.typ) — Typst `6 × 9 in` interior book template for compiling the full graduation book PDF.
+- [`inkhaven-book/designs/boards/`](inkhaven-book/designs/boards/) — contact sheets for all cover exploration rounds (7 print-ready 4K designs plus Round 4/5 tail and cute variants).
 - [`.agents/skills/essay-covers/`](.agents/skills/essay-covers/SKILL.md) — the cover-generation skill and scripts used to gather references, generate panels, and build mood boards.
 

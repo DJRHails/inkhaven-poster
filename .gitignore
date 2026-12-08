@@ -3,6 +3,6 @@
 .data/
 .ruff_cache/
 __pycache__/
-book/out/
-book/build/
+inkhaven-book/out/
+inkhaven-book/build/
 

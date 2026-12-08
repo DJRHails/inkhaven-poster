@@ -1,6 +1,6 @@
 // Sample compilation of the 6x9 in Inkhaven Graduation Book interior.
 // Compile from the repository root:
-//   typst compile --root . --font-path book/fonts book/examples/sample-book.typ book/out/sample-book.pdf
+//   typst compile --root . --font-path inkhaven-book/fonts inkhaven-book/examples/sample-book.typ inkhaven-book/out/sample-book.pdf
 
 #import "../book.typ": *
 
@@ -63,7 +63,7 @@
 
   Once all forty-two essays are compiled, read the physical page count from the
   output PDF and pass `--pages <N> --stock kdp-cream` to
-  `book/tools/build_cover_pdf.py`. The cover PDF recalculates its spine width
+  `inkhaven-book/tools/build_cover_pdf.py`. The cover PDF recalculates its spine width
   and full spread dimensions automatically so the cover and interior can never
   drift out of sync.
 ]

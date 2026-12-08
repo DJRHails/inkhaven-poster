@@ -5,7 +5,7 @@ Format follows the author's second mock-up (engraved cracked classical head; "On
 
 - `tools/round1.json`: generation specs (gemini-3-pro-image, 1K, via essay-covers generate_panels.py).
 - `tools/upscale.py`: re-renders a chosen engraving at 4K (same picture, finer line work). Cached.
-- `tools/build_cover_pdf.py`: typesets the cover in Typst (`book/cover.typ`) to a print-ready
+- `tools/build_cover_pdf.py`: typesets the cover in Typst (`inkhaven-book/cover.typ`) to a print-ready
   vector PDF with embedded fonts, exact trim/bleed boxes, and optional proof guides.
 - `tools/wraparound.py design.json out.png`: original HTML/CSS renderer via headless Chromium.
 - `tools/board.py`: tiles finished covers.
